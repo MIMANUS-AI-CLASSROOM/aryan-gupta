@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${env:LOCALAPPDATA}\\Programs\\Python\\Python314\\python.exe",
+    "code-runner.executorMap": {
+        "python": "cls; py -3.14 -u"
+    },
+    "terminal.integrated.env.windows": {
+        "PATH": "${env:LOCALAPPDATA}\\Programs\\Python\\Python314;${env:LOCALAPPDATA}\\Programs\\Python\\Python314\\Scripts;${env:PATH}"
+    }
+}
